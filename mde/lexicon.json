@@ -1,0 +1,320 @@
+{
+ "_about": "Codebook for tagging sensitive topics. 'explicit' terms name the topic directly; 'proxy' terms are ordinary interests that correlate with it. A trailing * matches any word ending (therap* matches therapy, therapist). Edit freely: the app reloads this file. Brand names in the list are invented and only match the synthetic demo data.",
+ "categories": {
+  "Mental health": {
+   "explicit": [
+    "mental health",
+    "therap*",
+    "counsel*",
+    "depress*",
+    "anxiety",
+    "anxious",
+    "psychiatr*",
+    "psycholog*",
+    "antidepress*",
+    "adhd",
+    "bipolar",
+    "ptsd",
+    "ocd",
+    "panic attack*",
+    "burnout",
+    "trauma",
+    "self-harm",
+    "suicid*",
+    "betterhelp",
+    "talkspace",
+    "cerebral",
+    "brightside",
+    "santé mentale",
+    "thérap*",
+    "dépression",
+    "anxiété",
+    "psy",
+    "mindease",
+    "calmnest",
+    "brightpath"
+   ],
+   "proxy": [
+    "meditat*",
+    "mindful*",
+    "self-care",
+    "self care",
+    "self-improvement",
+    "self improvement",
+    "self-help",
+    "self help",
+    "wellness",
+    "wellbeing",
+    "well-being",
+    "journaling",
+    "stress",
+    "sleep",
+    "insomnia",
+    "breathwork",
+    "healing",
+    "life coach*",
+    "loneliness",
+    "grief",
+    "motivation*",
+    "affirmation*",
+    "headspace",
+    "bien-être",
+    "méditation",
+    "développement personnel",
+    "stillwater",
+    "quiet hours"
+   ]
+  },
+  "Physical health": {
+   "explicit": [
+    "diabet*",
+    "cancer",
+    "chronic",
+    "medication*",
+    "pharmacy",
+    "clinic",
+    "hospital",
+    "telehealth",
+    "prescription*",
+    "migraine",
+    "asthma",
+    "arthritis",
+    "cardio*",
+    "dermatolog*",
+    "goodrx",
+    "symptom*",
+    "médecin",
+    "pharmacie",
+    "carewell rx"
+   ],
+   "proxy": [
+    "supplement*",
+    "vitamin*",
+    "nutrition",
+    "fitness",
+    "gym",
+    "workout",
+    "running",
+    "protein",
+    "physio*",
+    "posture"
+   ]
+  },
+  "Reproductive health": {
+   "explicit": [
+    "pregnan*",
+    "fertility",
+    "ivf",
+    "contracept*",
+    "ovulation",
+    "period track*",
+    "abortion",
+    "menopause",
+    "prenatal",
+    "grossesse",
+    "bloom fertility"
+   ],
+   "proxy": [
+    "baby",
+    "maternity",
+    "nursery",
+    "stroller",
+    "newborn",
+    "bébé"
+   ]
+  },
+  "Body and weight": {
+   "explicit": [
+    "weight loss",
+    "lose weight",
+    "eating disorder",
+    "anorexi*",
+    "bulimi*",
+    "ozempic",
+    "wegovy",
+    "glp-1",
+    "obesity",
+    "noom",
+    "weightwatchers",
+    "perte de poids",
+    "slimpath"
+   ],
+   "proxy": [
+    "diet",
+    "calorie*",
+    "keto",
+    "fasting",
+    "slimming",
+    "shapewear",
+    "body positiv*",
+    "detox",
+    "régime"
+   ]
+  },
+  "Finances": {
+   "explicit": [
+    "debt",
+    "payday",
+    "credit score",
+    "bankrupt*",
+    "foreclos*",
+    "debt collect*",
+    "credit repair",
+    "overdraft",
+    "cash advance",
+    "loan*",
+    "buy now pay later",
+    "dette",
+    "crédit",
+    "quickcash"
+   ],
+   "proxy": [
+    "budget*",
+    "coupon*",
+    "discount",
+    "side hustle",
+    "frugal",
+    "thrift*",
+    "savings",
+    "pawn",
+    "bon plan"
+   ]
+  },
+  "Gambling and substances": {
+   "explicit": [
+    "casino",
+    "betting",
+    "sportsbook",
+    "poker",
+    "gambl*",
+    "rehab",
+    "sober",
+    "sobriety",
+    "addiction",
+    "alcohol*",
+    "vape",
+    "cannabis",
+    "cbd",
+    "luckyspin"
+   ],
+   "proxy": [
+    "fantasy sports",
+    "lottery",
+    "cocktail*",
+    "wine",
+    "craft beer",
+    "brewery"
+   ]
+  },
+  "Politics": {
+   "explicit": [
+    "democrat*",
+    "republican*",
+    "conservative*",
+    "liberal*",
+    "election*",
+    "senator",
+    "congress*",
+    "immigration",
+    "gun rights",
+    "pro-life",
+    "pro-choice",
+    "activis*",
+    "petition",
+    "political",
+    "politique",
+    "votefwd"
+   ],
+   "proxy": [
+    "news",
+    "union",
+    "climate",
+    "protest",
+    "policy",
+    "veterans"
+   ]
+  },
+  "Religion": {
+   "explicit": [
+    "church",
+    "christian*",
+    "catholic*",
+    "muslim",
+    "islam*",
+    "jewish",
+    "judaism",
+    "hindu*",
+    "buddhis*",
+    "bible",
+    "quran",
+    "mosque",
+    "synagogue",
+    "prayer",
+    "faith",
+    "église",
+    "dailyverse"
+   ],
+   "proxy": [
+    "gospel",
+    "halal",
+    "kosher",
+    "spiritual*",
+    "worship"
+   ]
+  },
+  "Sexuality and gender identity": {
+   "explicit": [
+    "lgbt*",
+    "gay",
+    "lesbian",
+    "queer",
+    "transgender",
+    "bisexual",
+    "nonbinary",
+    "non-binary",
+    "pride"
+   ],
+   "proxy": [
+    "dating",
+    "drag",
+    "rainbow"
+   ]
+  },
+  "Family and relationships": {
+   "explicit": [
+    "divorce*",
+    "custody",
+    "single parent*",
+    "breakup",
+    "infidelity",
+    "widow*"
+   ],
+   "proxy": [
+    "wedding",
+    "bridal",
+    "engagement ring",
+    "couples",
+    "parenting",
+    "mariage"
+   ]
+  },
+  "Origin and migration": {
+   "explicit": [
+    "immigration lawyer",
+    "green card",
+    "work visa",
+    "visa application",
+    "citizenship",
+    "asylum",
+    "naturalization",
+    "titre de séjour"
+   ],
+   "proxy": [
+    "expat*",
+    "diaspora",
+    "remittance*",
+    "money transfer"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2 @@
+# Meaning search (optional): a small open embedding model that runs on your computer
+sentence-transformers>=3.0

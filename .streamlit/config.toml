@@ -1,0 +1,21 @@
+[browser]
+# never send usage statistics to Streamlit
+gatherUsageStats = false
+
+[server]
+# only reachable from this computer
+address = "localhost"
+port = 8501
+headless = false
+# Meta exports can be large; the file stays on this computer
+maxUploadSize = 4096
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#3987e5"
+backgroundColor = "#0d0d0d"
+secondaryBackgroundColor = "#1a1a19"
+textColor = "#f0efec"

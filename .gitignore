@@ -1,0 +1,9 @@
+# your data never goes into git
+exports/*
+!exports/README.md
+*.zip
+analysis_out/
+cache/
+__pycache__/
+.DS_Store
+.venv/
